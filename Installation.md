@@ -17,6 +17,7 @@ Dependencies needed on dev machine (tested for Debian jessie and sid):
 $ sudo apt-get install python build-essential python-setuptools python-dev python-pip
 $ sudo apt-get install binutils libproj-dev gdal-bin libgeoip1 python-gdal
 $ sudo apt-get install libjpeg-dev libpng3 libpng12-dev libfreetype6-dev zlib1g-dev
+$ sudo apt-get install jpegoptim optipng
 ```
 
 ## Installation on Debian like systems (jessie+):
@@ -28,6 +29,7 @@ $ sudo apt-get install postgresql postgresql-client-9.4 postgresql-server-dev-9.
 $ sudo apt-get install binutils libproj-dev gdal-bin libgeoip1 python-gdal
 $ sudo apt-get install postgresql-9.4-postgis-2.1
 $ sudo apt-get install libjpeg-dev libpng3 libpng12-dev libfreetype6-dev zlib1g-dev
+$ sudo apt-get install jpegoptim optipng
 ```
 Configure postgre
 ```sh
