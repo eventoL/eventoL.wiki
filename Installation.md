@@ -69,6 +69,16 @@ $ sudo apt-get install pgadmin3
 $ pip install -U -r requirements.txt --allow-external django-generic-confirmation --allow-unverified django-generic-confirmation
 ```
 
+### Conflict with django-generic-confirmation
+```sh
+$ git clone https://github.com/arneb/django-generic-confirmation.git
+$ cd django-generic-confirmation
+$ python setup.py install
+$ cd ..
+$ rm -rf django-generic-confirmation
+$ pip install -r requirements.txt
+```
+
 ### Bower
 We're using bower for frontend dependencies. So:
 
