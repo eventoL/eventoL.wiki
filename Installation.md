@@ -80,6 +80,13 @@ We're using bower for frontend dependencies. So:
 @/project-root $ bower install
 ```
 
+### For compiling LESS on dev
+
+```sh
+$ sudo npm install -g less
+
+```
+
 ### Django stuff
 
 First of all, change in settings.py URLS, PATHS, DATABASE and EMAIL related settings with your specific configuration.
