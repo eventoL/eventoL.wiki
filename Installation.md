@@ -72,7 +72,7 @@ $ sudo apt-get install pgadmin3
 $ pip install -U -r requirements.txt --allow-external django-generic-confirmation --allow-unverified django-generic-confirmation
 ```
 
-### Conflict with django-generic-confirmation
+### If you have any conflict with django-generic-confirmation
 ```sh
 $ git clone https://github.com/arneb/django-generic-confirmation.git
 $ cd django-generic-confirmation
@@ -124,4 +124,10 @@ Importing all cities for django-cities (geolocalization)
 
 ```sh
 $ python manage.py cities --import=all --force #This may take a long time!
+```
+
+### If you want to populate the db with some initial example data
+
+```sh
+$ python manage.py loaddata manager/initial_data.json
 ```
