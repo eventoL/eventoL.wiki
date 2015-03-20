@@ -131,3 +131,10 @@ $ python manage.py cities --import=all --force #This may take a long time!
 ```sh
 $ python manage.py loaddata manager/initial_data.json
 ```
+
+### Update tranlations
+
+```sh
+$ django-admin makemessages --locale=es
+$ django-admin compilemessages
+```
