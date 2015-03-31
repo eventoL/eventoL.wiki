@@ -90,7 +90,7 @@ We're using bower for frontend dependencies. So:
 * Install bower dependencies:
 
 ```sh
-@/project-root $ bower install
+@/project-root$ bower install
 ```
 
 ### For compiling LESS on dev
@@ -100,6 +100,15 @@ $ sudo npm install -g less
 
 ```
 
+### Compiling
+
+Every time you make a change to a less file, you'll need to compile it again. Also, the first time you clone the repo, you'll need to compile them
+
+
+```sh
+@/project-root$ lessc manager/static/manager/less/flisol.less > manager/static/manager/css/flisol.css
+@/project-root$ lessc manager/static/manager/less/flisol-bootstrap.less > manager/static/manager/css/flisol-bootstrap.css
+```
 ### Django stuff
 
 First of all, change in settings.py URLS, PATHS, DATABASE and EMAIL related settings with your specific configuration.
