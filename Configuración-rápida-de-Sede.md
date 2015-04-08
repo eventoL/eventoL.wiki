@@ -37,6 +37,6 @@ Por defecto, cada sede tiene un contacto, que es el formulario de la página y q
 * Hacer click en el botón "Añadir Contact" en la parte superior derecha.
 * Completar el formulario con los datos:
   * **Tipo de contacto**: Por ejemplo, facebook, twitter, IRC, Lista de correos. Hay algunos predefinidos, pero si no está el que buscás, se puede agregar uno nuevo haciendo click en el "+" que tiene al lado. Los datos que pide son "Nombre" (que es por ejemplo "Wiki", "Mail") y "Class para el ícono", que es una clase de font-awesome para mostrar (http://fontawesome.io/icons/). Si tenés dudas con esto, no dudes en contactarnos!
-  * **URL**: Es el link correspondiente al contacto (completo). Por ejemplo, si fuera una página de facebook, hay que poner "http://facebook.com/tuPagina".
+  * **URL**: Es el link correspondiente al contacto (completo). Por ejemplo, si fuera una página de facebook, hay que poner "http://facebook.com/laPaginaDeTuSede".
   * **Texto**: Es le nombre para mostrar en el menú desplegable. Por ejemplo "Página de Facebook" o "@UsuarioDeTwitter".
   * **Sede**: La sede que corresponda.
