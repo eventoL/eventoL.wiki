@@ -1,7 +1,7 @@
 # Registrar una Instalación
 
 * Para cargar una instalación, se debe haber registrado e iniciado sesión como **Instalador**
-   (Ver [Registración del Instalador](https://github.com/reyiyo/eventoL/wiki/Registraci%C3%B3n-del-Instalador))
+   (Ver [Registración del Instalador](https://github.com/reyiyo/eventoL/wiki/D_Registraci%C3%B3n-del-Instalador))
 
 * En el menú **Colaboradores**, ir a la opción de **Cargar una instalación** :
 
