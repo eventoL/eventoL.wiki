@@ -24,3 +24,5 @@ Los datos de la sede se administran desde la página de administración. Para es
   * **Fecha límite para Propuestas**: Es la fecha límite hasta la cual se pueden enviar propuestas de charla. Pasada esa fecha, el sistema no permitirá enviar más propuestas. Por defecto, está en el pasado, por lo que hay que poner la fecha correspondiente para que se habilite el envío de propuestas de charla.
   * **Lugar**: No se usa y no es necesario configurar.
   * **URL**: Es la url para la página de la sede. Case-insensitive. Esa es la url específica que se puede distribuir (flisol.usla.org.ar/sede/**{URL}**). Recomendamos NO cambiarla.
+
+## Administrar los contactos de la sección "Seguinos!"
