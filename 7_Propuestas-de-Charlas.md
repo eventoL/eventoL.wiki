@@ -1,6 +1,6 @@
 # Propuestas de Charlas
 
-* Desde la página del evento (http://flisol.usla.org.ar/), seleccionar la sede en la que se quiera proponer una charla.
+Desde la página del evento (http://flisol.usla.org.ar/), seleccionar la sede en la que se quiera proponer una charla.
 
 * Elegir la opción: **Proponé tu Charla!** 
 
