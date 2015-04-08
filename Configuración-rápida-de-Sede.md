@@ -26,3 +26,6 @@ Los datos de la sede se administran desde la página de administración. Para es
   * **URL**: Es la url para la página de la sede. Case-insensitive. Esa es la url específica que se puede distribuir (flisol.usla.org.ar/sede/**{URL}**). Recomendamos NO cambiarla.
 
 ## Administrar los contactos de la sección "Seguinos!"
+Cada sede puede cargar sus propios links de contacto que aparecen en la sección "Seguinos!" del menú superior:
+![seguinos](http://i58.tinypic.com/25kpro3.png)
+
