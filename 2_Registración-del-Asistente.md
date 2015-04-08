@@ -5,7 +5,7 @@
 
 * Allí, seleccionar la sede más cercana a tu ubicación:
 
- **(!)** La elección de la sede al inicio de la registración será de importancia para las demás configuraciones.
+ **(!) La elección de la sede al inicio de la registración será de importancia para las demás configuraciones.**
 
 * En el menú seleccionar la opción **Registración** de la página
 
