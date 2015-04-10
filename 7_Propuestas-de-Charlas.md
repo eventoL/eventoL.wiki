@@ -24,4 +24,4 @@ Además, cuenta con la opción de aportar material multimedia que se vaya a util
 
 Al enviar la información sobre la presentación, los colaboradores podrán evaluar la propuesta. Esto se realizará a través de la página del evento (http://flisol.usla.org.ar/)
 
-Más info en | [Registración de Colaborador](https://github.com/reyiyo/eventoL/wiki/3_Registraci%C3%B3n-del-Colaborador) y | Listado de Charlas ///AGREGAR LINK///
+Más info en | [Registración de Colaborador](https://github.com/reyiyo/eventoL/wiki/3_Registraci%C3%B3n-del-Colaborador) y | [Listado y votación de Charlas](https://github.com/reyiyo/eventoL/wiki/8_Lista-Votaci%C3%B3n-de-Charlas)
