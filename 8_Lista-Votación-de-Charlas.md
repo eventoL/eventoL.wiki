@@ -22,7 +22,7 @@ Además se tendrá la opción de votar y comentar las charlas que se vayan propo
 
 ![vote_page](http://i58.tinypic.com/2ik6tc9.png)
 
-Así como también, dejar comentarios para todos los usuarios que vean la propuesta de la charla:)
+Así como también, dejar comentarios para todos los usuarios que vean la propuesta de la charla :)
 
 
 
