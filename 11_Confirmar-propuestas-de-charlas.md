@@ -6,7 +6,7 @@ En el caso que no se haya registrado, ver | [Registración del Colaborador](http
 
 Para ver el listado o agregar charlas, ver | [Listado y Votación](https://github.com/reyiyo/eventoL/wiki/8_Lista-Votaci%C3%B3n-de-Charlas) o | [Propuestas de Charlas](https://github.com/reyiyo/eventoL/wiki/7_Propuestas-de-Charlas)
 
-* Si el cronograma todavía no esta confirmado seleccionar la opción **Cronograma de Charlas**, en el caso de ya estar confirmado ir a **Colaborador -> Cronograma de Charlas** (En esa lista van a estar todas las propuestas de charlas)
+* Si el cronograma todavía no esta confirmado seleccionar la opción **Cronograma de Charlas**, en el caso de ya estar confirmado ir a **Colaborador -> Lista de Charlas** (En esa lista van a estar todas las propuestas de charlas)
 
 * Seleccionar un charla sin confirmar para confirmarla:
 
