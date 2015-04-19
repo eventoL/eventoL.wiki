@@ -40,7 +40,8 @@ Para ver el listado o agregar charlas, ver | [Listado y Votación](https://githu
  
  ![enviar](http://i57.tinypic.com/2lna51t.png)
 
-# Errores posibles (siempre y cuando las dos charlas sean en la misma aula):
+# Errores posibles:
+(siempre y cuando las dos charlas sean en la misma aula)
 
 * Hora de fin igual a la hora de inicio:
 
