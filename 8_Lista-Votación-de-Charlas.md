@@ -11,12 +11,10 @@ En el caso que no se haya registrado, ver | [Registración del Colaborador](http
 ![talk_no_confirmada](http://i57.tinypic.com/2vacps3.png)
 
 * A la derecha, habrá un menú desplegable que brindará más detalle de la presentación, teniendo dos opciones:
-  - **Convetir en Charla**: Cambia el estado de una propuesta de charla a una charla activa que se agregará al cronograma del evento.
+  - **Convertir en Charla**: Cambia el estado de una propuesta de charla a una charla activa que se agregará al cronograma del evento.
   - **Ver propuesta**: muestra el detalle completo de la charla.
 
-
 ![options_proposal_talk](http://i61.tinypic.com/14mw413.png)
-
  
 Además se tendrá la opción de votar y comentar las charlas que se vayan proponiendo a través de la página:
 
