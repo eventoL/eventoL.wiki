@@ -44,14 +44,14 @@ Para ver el listado o agregar charlas, ver | [Listado y Votación](https://githu
 
 * Hora de fin igual a la hora de inicio:
 
-[!mismo_horario](http://i57.tinypic.com/xaw8zd.png)
+![mismo_horario](http://i57.tinypic.com/xaw8zd.png)
 
 * Hora de inicio mayor a la hora de fin:
 
-[!hora_inicio_mayor_que_la_de_fin](http://i58.tinypic.com/315g83o.png)
+![hora_inicio_mayor_que_la_de_fin](http://i58.tinypic.com/315g83o.png)
 
 * No valido por otros motivos:
  * Horario de inicio dentro de un horarios reservado para otra charla
  * Horario de fin dentro de un horarios reservado para otra charla
 
-[!no_valido](http://i61.tinypic.com/2jb06dw.png)
+![no_valido](http://i61.tinypic.com/2jb06dw.png)
