@@ -1,5 +1,8 @@
 # Administración de Salas/Aulas
 
+Para esto, deberán estar registrados como usuario Colaborador o Instalador.
+En el caso que no se haya registrado, ver | [Registración del Colaborador](https://github.com/reyiyo/eventoL/wiki/3_Registraci%C3%B3n-del-Colaborador) o | [Registración del Instalador](https://github.com/reyiyo/eventoL/wiki/4_Registraci%C3%B3n-del-Instalador)
+
 * Ir a la página de administración (http://flisol.usla.org.ar/admin) 
 
 * Allí, seleccionar la pestaña Salas:
