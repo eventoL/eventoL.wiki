@@ -1,9 +1,10 @@
 ## Exportar datos de asistentes, colaboradores.
-
+![Eventol - Exportación de datos](http://es.tinypic.com/r/29bd40p/8)
 Para exportar los datos, se necesita estar registrado y logueado como colaborador.
 Desde el menu de inicio el colaborador podrá hacer click para exportar los siguientes items: 
 **Propuestas de charla - Asistentes - Instaladores - Instalaciones - Colaboradores**
-![los resaltados en rojo son los exportables](/home/fer7deb/Imágenes/uno.png)
+
+
 Ahora por ejemplo exportamos los asistentes: 
 * Click en asistentes.
 * Click en exportar.
