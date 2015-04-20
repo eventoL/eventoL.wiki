@@ -2,7 +2,7 @@
 Para exportar los datos, se necesita estar registrado y logueado como colaborador.
 Desde el menu de inicio el colaborador podrá hacer click para exportar los siguientes items: 
 **Propuestas de charla - Asistentes - Instaladores - Instalaciones - Colaboradores**
-![]([IMG]http://i57.tinypic.com/29bd40p.jpg[/IMG])
+http://i57.tinypic.com/29bd40p.jpg
 
 ### Ahora por ejemplo exportamos los asistentes: 
 * Click en asistentes.
