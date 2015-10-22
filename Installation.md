@@ -7,7 +7,7 @@ We're using postgis for events geolocalization. For development there are 2 opti
 Run the container:
 
 ```sh
-$ docker run -dit -p 5432:5432 reyiyo/eventol-postgre
+docker run -dit --name EventoL --hostname EventoL -p 5432:5432 reyiyo/eventol-postgre
 ```
 And the database will be magically available on localhost:5432!
 
